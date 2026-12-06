@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://creekyank.github.io/regex-cron-jwt-dev-toolbox/sitemap.xml
